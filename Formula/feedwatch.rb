@@ -5,22 +5,22 @@ class Feedwatch < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/andreswebs/feedwatch/releases/download/v0.0.7/feedwatch-darwin-arm64-v0.0.7.tar.gz"
-      sha256 "4a87a5f854fc29773f827d6408a5d718eb70ad72c2d2637cd093ad106192b415"
+      url "https://github.com/andreswebs/feedwatch/releases/download/v0.0.8/feedwatch-darwin-arm64-v0.0.8.tar.gz"
+      sha256 "84a6786a23604f339ab6c84f3d485020709cbb4e030630fe4deac9ca11d062d2"
     end
     on_intel do
-      url "https://github.com/andreswebs/feedwatch/releases/download/v0.0.7/feedwatch-darwin-amd64-v0.0.7.tar.gz"
-      sha256 "0a05c2ff9c3ae3e720ed2e4e1d1cfa0703267e8cf795df4ef8986364e552764e"
+      url "https://github.com/andreswebs/feedwatch/releases/download/v0.0.8/feedwatch-darwin-amd64-v0.0.8.tar.gz"
+      sha256 "330d0ac58fa755e3748af2f86f8d3f1859b9392b7c8bb738cc4281d20aed53a6"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/andreswebs/feedwatch/releases/download/v0.0.7/feedwatch-linux-arm64-v0.0.7.tar.gz"
-      sha256 "c0dc65ab729b0034c2dbcff26fe6e28f06128264909813786f878170facc3692"
+      url "https://github.com/andreswebs/feedwatch/releases/download/v0.0.8/feedwatch-linux-arm64-v0.0.8.tar.gz"
+      sha256 "27e856691dc08c29b337fdd24e9cf762798003ee7f8b4520b3568eddb7d61e84"
     end
     on_intel do
-      url "https://github.com/andreswebs/feedwatch/releases/download/v0.0.7/feedwatch-linux-amd64-v0.0.7.tar.gz"
-      sha256 "2c51c579d6be2c411e03358922196d943a5f915e6d0471d15371c04455682e16"
+      url "https://github.com/andreswebs/feedwatch/releases/download/v0.0.8/feedwatch-linux-amd64-v0.0.8.tar.gz"
+      sha256 "a11a009e45233310b2aaed82c784c8dd9a94cff27910b1d33f5433d964d5ecda"
     end
   end
 

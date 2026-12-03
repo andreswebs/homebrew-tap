@@ -5,22 +5,22 @@ class AiDistiller < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/janreges/ai-distiller/releases/download/v1.5.0/aid-darwin-arm64-v1.5.0.tar.gz"
-      sha256 "b58ad4194ae3f47468df86ac413fadebdd7735307d381a84dbbf7164051dbc8a"
+      url "https://github.com/janreges/ai-distiller/releases/download/v1.6.0/aid-darwin-arm64-v1.6.0.tar.gz"
+      sha256 "0dee856ddf77b369e2d61168ccf2374340dde421953716033e2982295e2b23f8"
     end
     on_intel do
-      url "https://github.com/janreges/ai-distiller/releases/download/v1.5.0/aid-darwin-amd64-v1.5.0.tar.gz"
-      sha256 "a902be9541dc422cd6f717e4a8ac2f4377114a3d3f4b0514446afc73b3e8d42e"
+      url "https://github.com/janreges/ai-distiller/releases/download/v1.6.0/aid-darwin-amd64-v1.6.0.tar.gz"
+      sha256 "1345fff6d90e69ea2f2d3937880dee2c8f31c673f91a09aa4e0fb1a1b2eff09c"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/janreges/ai-distiller/releases/download/v1.5.0/aid-linux-arm64-v1.5.0.tar.gz"
-      sha256 "0a7c4fe536778b322aeadff04d4719d8baf6fa24aad56a058e1814d3ecc36c41"
+      url "https://github.com/janreges/ai-distiller/releases/download/v1.6.0/aid-linux-arm64-v1.6.0.tar.gz"
+      sha256 "1a127e903762c19e664848b9e60f969808129fb631ede9e7aafa7f3e20284605"
     end
     on_intel do
-      url "https://github.com/janreges/ai-distiller/releases/download/v1.5.0/aid-linux-amd64-v1.5.0.tar.gz"
-      sha256 "e72b8c89545513389b8c97ab34c77fdfb006cbd701e7e4ba5bc397ed1bcb0908"
+      url "https://github.com/janreges/ai-distiller/releases/download/v1.6.0/aid-linux-amd64-v1.6.0.tar.gz"
+      sha256 "c7514ead218c0c8f89ea77daedfcf2a07adf7cae957d7d703a7050fde2ef341b"
     end
   end
 
