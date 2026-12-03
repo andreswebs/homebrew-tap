@@ -40,6 +40,6 @@ class Feedwatch < Formula
   end
 
   test do
-    assert_match "\"version\":\"#{version}\"", shell_output("#{bin}/feedwatch --version")
+    assert_match "\"version\":\"v#{version}\"", shell_output("#{bin}/feedwatch --version")
   end
 end
